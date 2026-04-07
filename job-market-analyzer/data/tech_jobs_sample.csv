@@ -1,0 +1,41 @@
+job_title,required_skills,company,location,salary
+Data Analyst,"Python;SQL;Excel;Power BI;Statistics",Insight Labs,Sao Paulo,6500
+Data Scientist,"Python;SQL;Machine Learning;Pandas;Scikit-learn",Nexa Data,Remote,11000
+Backend Developer,"Python;Django;REST API;PostgreSQL;Docker",CloudForge,Rio de Janeiro,9500
+Frontend Developer,"JavaScript;React;HTML;CSS;TypeScript",WebWave,Remote,9000
+Full Stack Developer,"JavaScript;Node.js;React;MongoDB;Docker",Stackify,Curitiba,10500
+DevOps Engineer,"AWS;Docker;Kubernetes;Linux;CI/CD",InfraCore,Sao Paulo,13000
+Software Engineer,"Java;Spring Boot;SQL;Git;Microservices",CodeSphere,Belo Horizonte,12000
+Machine Learning Engineer,"Python;TensorFlow;SQL;Docker;MLOps",AI Motion,Remote,14000
+Business Intelligence Analyst,"SQL;Power BI;Excel;Data Modeling;ETL",Bright Metrics,Porto Alegre,8000
+Data Engineer,"Python;SQL;Airflow;Spark;AWS",DataFlow,Sao Paulo,12500
+QA Engineer,"Selenium;Python;Test Automation;Git;CI/CD",Quality First,Campinas,8500
+Cybersecurity Analyst,"Network Security;SIEM;Python;Linux;Risk Analysis",SecureNet,Remote,11500
+Cloud Engineer,"AWS;Terraform;Python;Linux;Docker",SkyOps,Sao Paulo,13500
+Mobile Developer,"Kotlin;Android;REST API;Git;Firebase",AppNova,Florianopolis,9800
+Product Analyst,"SQL;Python;Excel;A/B Testing;Tableau",Product Hub,Remote,9200
+Data Analyst,"SQL;Excel;Power BI;Python;Data Visualization",Insight Labs,Rio de Janeiro,7000
+Frontend Developer,"JavaScript;Vue.js;HTML;CSS;Git",PixelSoft,Recife,8500
+Backend Developer,"Node.js;Express;MongoDB;REST API;Docker",ByteHouse,Remote,10000
+Data Scientist,"Python;R;Machine Learning;SQL;Statistics",Quant Minds,Sao Paulo,11800
+DevOps Engineer,"Azure;Docker;Kubernetes;Linux;Terraform",DeployNow,Remote,13200
+Software Engineer,"Python;FastAPI;PostgreSQL;Redis;Docker",Core Systems,Campinas,12500
+Data Engineer,"Python;SQL;ETL;Airflow;Snowflake",Lakehouse Tech,Remote,12800
+Business Analyst,"Excel;SQL;Power BI;Communication;KPIs",Vision Corp,Sao Paulo,7600
+QA Analyst,"Manual Testing;Jira;Test Cases;Agile;Communication",AssureIT,Curitiba,6000
+Machine Learning Engineer,"Python;PyTorch;MLOps;AWS;Docker",Neural Stack,Remote,14500
+Cloud Architect,"AWS;Azure;Terraform;Kubernetes;Security",Cloud Prime,Brasilia,17000
+Frontend Developer,"TypeScript;React;Next.js;CSS;Git",UI Studio,Remote,9800
+Backend Developer,"Java;Spring Boot;MySQL;Docker;Git",Enterprise Labs,Sao Paulo,11200
+Data Analyst,"SQL;Python;Tableau;Excel;Statistics",Analytica,Porto Alegre,7800
+Software Engineer,"C#;.NET;SQL;Azure;Git",North Systems,Remote,11800
+Site Reliability Engineer,"Linux;Kubernetes;Docker;Monitoring;AWS",Reliant Tech,Sao Paulo,15000
+BI Developer,"SQL;Power BI;DAX;ETL;Excel",Metrics Pro,Fortaleza,9000
+Full Stack Developer,"Python;React;PostgreSQL;Docker;Git",BuildFast,Remote,10800
+Data Scientist,"Python;NLP;Machine Learning;SQL;Pandas",TextBrain,Belo Horizonte,12200
+Cybersecurity Engineer,"Python;SIEM;Incident Response;Linux;Cloud Security",ShieldOps,Remote,13800
+Mobile Developer,"Flutter;Dart;REST API;Firebase;Git",Mobility Labs,Sao Paulo,10200
+Product Manager,"SQL;Analytics;Roadmapping;Communication;Agile",ScaleUp,Remote,13000
+Backend Developer,"Go;Microservices;PostgreSQL;Docker;Kafka",HighScale,Rio de Janeiro,14000
+Frontend Developer,"JavaScript;Angular;HTML;CSS;RxJS",WebCore,Sao Paulo,9200
+Data Engineer,"Python;Spark;Kafka;AWS;SQL",Pipeline Works,Remote,14200
